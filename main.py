@@ -112,17 +112,19 @@ def decode_token(token: str) -> dict:
 # ---------- FastAPI app and CORS ----------
 app = FastAPI(title="Minimal Auth API with Video Uploads")
 
+# main.py (edit this part)
 origins = [
+    "https://demo-course-frontend.vercel.app",  # <-- add your Vercel URL
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "http://localhost:3000",
     "http://127.0.0.1:3000",
-    # add other dev origins if you use them
+    # add other domains if needed
 ]
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,    # set to ["*"] for quick dev if you prefer
+    allow_origins=origins,    # ok to set ["*"] for quick testing (not recommended for prod)
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
