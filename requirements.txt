@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-jose==3.3.0
+passlib==1.7.4
+bcrypt==4.0.1
+python-jose  
+PyJWT
+pydantic
+python-multipart
